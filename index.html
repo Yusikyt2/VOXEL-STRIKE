@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOXEL-STRIKE — воксельный шутер для Windows</title>
+<meta name="description" content="VOXEL-STRIKE — офлайн-шутер с воксельной графикой, командным боем 5×5 и тренировкой. Скачай версию 1.0 для Windows.">
+<meta name="theme-color" content="#101716">
+<link rel="preload" as="image" href="assets/hangar.webp">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <div class="shell nav">
+    <a class="brand" href="#main"><span class="mark" aria-hidden="true"></span>VOXEL<span>–</span>STRIKE</a>
+    <nav aria-label="Навигация"><a href="#modes">Режимы</a><a href="#gallery">Скриншоты</a></nav>
+    <a class="button compact" href="#download">Скачать</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="shell hero-body">
+      <p class="eyebrow"><span aria-hidden="true"></span> ОФЛАЙН-ШУТЕР ДЛЯ WINDOWS</p>
+      <h1>VOXEL<span>-STRIKE</span></h1>
+      <p class="lead">Воксельный шутер от первого лица. Займи укрытие, держи фланг и приведи свою команду к победе за пять минут.</p>
+      <div class="actions">
+        <a class="button" href="#download" data-game-download>Скачать игру</a>
+        <a class="outline" href="#gallery">Скриншоты</a>
+      </div>
+      <p class="metadata">Версия 1.0 <span>·</span> Windows 10/11 x64</p>
+    </div>
+  </section>
+  <div class="strip"><div class="shell stats">
+    <div><strong>5 × 5</strong><span>Командный бой</span></div>
+    <div><strong>05:00</strong><span>Время матча</span></div>
+    <div><strong>ОФЛАЙН</strong><span>Игра с ботами</span></div>
+  </div></div>
+  <section id="modes" class="shell section">
+    <div class="section-title"><h2>Выбери режим</h2></div>
+    <div class="modes">
+      <article><span class="mode-icon" aria-hidden="true">▦</span><h3>Командный бой</h3><p>Ты и четыре союзника против пяти ботов. Обойди противника по боковым улицам или сражайся у автобуса в центре карты. Побеждает команда с большим счётом.</p></article>
+      <article><span class="mode-icon cyan" aria-hidden="true">⊹</span><h3>Тренировка</h3><p>Освой движение, перезарядку и стрельбу. Проверь трассеры и эффекты попаданий на отдельной карте.</p></article>
+    </div>
+  </section>
+  <section id="gallery" class="shell section">
+    <div class="section-title"><h2>Кадры из игры</h2><p>Нажми на кадр, чтобы открыть его в полном размере.</p></div>
+    <div class="gallery">
+      <button type="button" class="shot" data-index="0"><img src="assets/arena.webp" width="1920" height="1080" alt="Вид от первого лица на улицу с жёлтым автобусом" loading="lazy"><span>Перестрелка на улице <b aria-hidden="true">+</b></span></button>
+      <button type="button" class="shot" data-index="1"><img src="assets/squad.webp" width="1920" height="1080" alt="Союзный воксельный боец в начале матча" loading="lazy"><span>Старт командного боя <b aria-hidden="true">+</b></span></button>
+    </div>
+  </section>
+  <section id="download" class="shell section">
+    <div class="download">
+      <div><h2>Готов к матчу?</h2><p>Распакуй ZIP и запусти <code>VOXEL-STRIKE.exe</code>.</p><p id="download-status" role="status" hidden></p></div>
+      <a class="button" href="#download" data-game-download>Скачать версию 1.0</a>
+    </div>
+  </section>
+</main>
+<footer class="shell foot"><strong>VOXEL-STRIKE</strong><span>Windows 10/11 · x64</span></footer>
+<dialog id="lightbox" aria-label="Просмотр скриншотов">
+  <div class="dialog-nav"><button type="button" data-prev>Предыдущий</button><button type="button" data-next>Следующий</button><form method="dialog"><button>Закрыть</button></form></div>
+  <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+</dialog>
+</body>
+</html>
